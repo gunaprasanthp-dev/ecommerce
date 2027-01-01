@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="860ee2e2-ae61-4bf6-b36b-15d86a5d0fe5" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="potassium" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;gunaprasanthp-dev&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/gunaprasanthp-dev/ecommerce.git&quot;,
+    &quot;accountId&quot;: &quot;225f383e-1749-480b-9aaf-a4d5359d6867&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.586594401740655" />
+      <entry key="MS500" value="4.108076997862004" />
+      <entry key="S2" value="7.00008648112893" />
+      <entry key="S5" value="12.061096204431902" />
+      <entry key="S10" value="21.507100149020975" />
+      <entry key="S30" value="40.5062158638403" />
+      <entry key="S60" value="51.33730354318387" />
+      <entry key="M2" value="66.69842435318537" />
+      <entry key="M5" value="97.32360878972071" />
+      <entry key="M10" value="118.83486787184636" />
+      <entry key="M15" value="128.31209957997137" />
+      <entry key="M30" value="139.28105730544814" />
+      <entry key="H1" value="145.40392035813613" />
+      <entry key="H2" value="148.6404108517108" />
+      <entry key="H4" value="150.30450748034406" />
+      <entry key="D1" value="151.71521075312225" />
+      <entry key="W1" value="151.959261414726" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.5109516482342808E-108" />
+      <entry key="MS500" value="3.019726987457376E-22" />
+      <entry key="S2" value="4.229406387566722E-6" />
+      <entry key="S5" value="0.008944822026675035" />
+      <entry key="S10" value="0.15749254436432594" />
+      <entry key="S30" value="1.6685604226928847" />
+      <entry key="S60" value="3.803335381011798" />
+      <entry key="M2" value="6.712377929722353" />
+      <entry key="M5" value="11.109201546068647" />
+      <entry key="M10" value="13.87786218792844" />
+      <entry key="M15" value="15.06745367697355" />
+      <entry key="M30" value="16.43098143526506" />
+      <entry key="H1" value="17.18760482818411" />
+      <entry key="H2" value="17.586534041522523" />
+      <entry key="H4" value="17.791411346879634" />
+      <entry key="D1" value="17.964974146683616" />
+      <entry key="W1" value="17.994989868820163" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.531059324700075" />
+      <entry key="MS500" value="4.04990204068868" />
+      <entry key="S2" value="6.974530731415299" />
+      <entry key="S5" value="12.052354582419385" />
+      <entry key="S10" value="21.63429083124737" />
+      <entry key="S30" value="42.10795021675481" />
+      <entry key="S60" value="55.068593199379976" />
+      <entry key="M2" value="73.3479865328274" />
+      <entry key="M5" value="108.39127003083136" />
+      <entry key="M10" value="132.6867655281757" />
+      <entry key="M15" value="143.3607531275153" />
+      <entry key="M30" value="155.70178371085188" />
+      <entry key="H1" value="162.58616029651594" />
+      <entry key="H2" value="166.22419984829676" />
+      <entry key="H4" value="168.09453022718492" />
+      <entry key="D1" value="169.67995119618374" />
+      <entry key="W1" value="169.95421784122283" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3OHWeXgaycnFWjDHaKdNCnbwhtG" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;user-service-dev&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/springboot/fork/ecommerce&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="860ee2e2-ae61-4bf6-b36b-15d86a5d0fe5" name="Changes" comment="" />
+      <created>1798801068827</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798801068827</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
