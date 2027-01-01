@@ -8,19 +8,19 @@ pipeline {
             steps {
                 echo 'Building User Microservice...'
 
-                bat 'mvn -B clean verify'
+                bat 'cd user-service && mvn -B clean verify'
             }
         }
     }
 
     post {
         always {
-            junit '**/target/surefire-reports/*.xml'
+            junit 'user-service/target/surefire-reports/*.xml'
         }
 
         success {
             archiveArtifacts(
-                artifacts: 'target/*.jar',
+                artifacts: 'user-service/target/*.jar',
                 fingerprint: true
             )
             echo 'Build completed successfully!'
